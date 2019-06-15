@@ -7,7 +7,8 @@ Developed by Ziba Gandomkar (ziba.gandomkar@sydney.edu.au) in the Medical Imagin
 
 ### Instruction to use the application:
 
-1- Please double click on the exe file to run it. 
+1- Please download the exe file from [release page](https://github.com/ZibaGandomkar/AnnotateMammo/releases) and run the exe file. Please note your system's virus protection may ask you to confirm that you trust the source. Please say yes to proceed.
+ 
 A window like this will be appeared:
 
 ![](https://user-images.githubusercontent.com/37933707/59546666-3682d400-8f75-11e9-94c2-8916402aab7c.png)
