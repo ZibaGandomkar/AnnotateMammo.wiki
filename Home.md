@@ -2,7 +2,7 @@
 
 AnnotateMammo is an application for annotating location of lesions on mammographic images and also recording radiologists’ opinion on image quality, presence of the lesion on prior images, and selecting appropriate cancer type. 
 
-Developed by Ziba Gandomkar (ziba.gandomkar@sydney.edu.au) in the Medical Imaging Sciences discipline at the University of Sydney. Please report any issues to this email address. Please find more information my research in this area in [Google Scholar](https://scholar.google.com.au/citations?user=-v5GiB4AAAAJ&hl=en) and 
+Developed by Ziba Gandomkar (ziba.gandomkar@sydney.edu.au) in the Medical Imaging Sciences discipline at the University of Sydney. Please report any issues to this email address. Please find more information about my research in this area in [Google Scholar](https://scholar.google.com.au/citations?user=-v5GiB4AAAAJ&hl=en) and 
 [Researchgate](https://www.researchgate.net/profile/Ziba_Gandomkar2).
 
 ### Instruction to use the application:
